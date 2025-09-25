@@ -1,0 +1,425 @@
+<!-- Created with Jaspersoft Studio version 7.0.0.final using JasperReports Library version 7.0.0-b478feaa9aab4375eba71de77b4ca138ad2f62aa  -->
+<jasperReport name="Anexo6-ALN" language="java" pageWidth="595" pageHeight="842" columnWidth="555" leftMargin="20" rightMargin="20" topMargin="20" bottomMargin="20" uuid="28e46347-0ee6-44b1-9481-4a2e42e09a95">
+	<parameter name="fechaReporte" class="java.lang.String"/>
+	<parameter name="horaReporte" class="java.lang.String"/>
+	<parameter name="codigoSolicitud" class="java.lang.String"/>
+	<parameter name="numeroSuministro" class="java.lang.String"/>
+	<parameter name="modalidadAtencion" class="java.lang.String"/>
+	<parameter name="momentoRegistro" class="java.lang.String"/>
+	<parameter name="horaRegistro" class="java.lang.String"/>
+	<parameter name="nombreSolicitante" class="java.lang.String"/>
+	<parameter name="numeroDocumento" class="java.lang.String"/>
+	<parameter name="razonSocial" class="java.lang.String"/>
+	<parameter name="datosSolicitante" class="java.lang.String"/>
+	<parameter name="direccion" class="java.lang.String"/>
+	<parameter name="urbanizacionBarrio" class="java.lang.String"/>
+	<parameter name="provincia" class="java.lang.String"/>
+	<parameter name="numero" class="java.lang.String"/>
+	<parameter name="manzana" class="java.lang.String"/>
+	<parameter name="lote" class="java.lang.String"/>
+	<parameter name="distrito" class="java.lang.String"/>
+	<parameter name="numeroMedidor" class="java.lang.String"/>
+	<parameter name="telefono" class="java.lang.String"/>
+	<parameter name="correoElectronico" class="java.lang.String"/>
+	<parameter name="servicio" class="java.lang.String"/>
+	<parameter name="informacionSolicitud" class="java.lang.String"/>
+	<parameter name="logo" class="java.awt.Image"/>
+	<parameter name="telefonoCelular" class="java.lang.String"/>
+	<query language="sql"><![CDATA[]]></query>
+	<title height="94" splitType="Stretch">
+		<element kind="staticText" uuid="cc50dd0b-db92-428b-b09f-2ef9adb282dc" x="80" y="0" width="240" height="20" fontSize="12.0" bold="true">
+			<text><![CDATA[EPS AGUAS DE LIMA NORTE S.A.
+]]></text>
+		</element>
+		<element kind="image" uuid="a6f2faf5-7b00-488c-8e9a-d249c1deb5c1" x="0" y="0" width="70" height="80">
+			<expression><![CDATA[$P{logo}]]></expression>
+		</element>
+		<element kind="staticText" uuid="63db9f4e-d139-487d-a28b-1aea8d27937e" x="80" y="20" width="200" height="40" fontSize="8.0">
+			<text><![CDATA[AV. PUQUIO CANO S/N 5TA CUADRA
+Ruc:20158820260]]></text>
+		</element>
+		<element kind="staticText" uuid="fb70b67c-89ed-44c4-adfd-ce28b63170c0" x="250" y="20" width="100" height="20" fontSize="11.0" bold="true">
+			<text><![CDATA[Anexo 6]]></text>
+		</element>
+		<element kind="staticText" uuid="05a8bea7-7a94-406a-aa1e-47c679debc29" x="460" y="0" width="90" height="20">
+			<text><![CDATA[Página : 1 de 1]]></text>
+		</element>
+		<element kind="staticText" uuid="d055472b-e5e7-4471-9d9e-ca5d54bc1562" x="438" y="24" width="100" height="16">
+			<text><![CDATA[Fecha : ]]></text>
+		</element>
+		<element kind="staticText" uuid="5f0e5ce8-0385-41c9-85a7-28f0e9690f4b" x="438" y="40" width="100" height="16">
+			<text><![CDATA[Hora   : ]]></text>
+		</element>
+		<element kind="textField" uuid="1dd57750-d943-4bbd-806e-f0fd669926ef" x="480" y="24" width="70" height="16">
+			<expression><![CDATA[$P{fechaReporte}]]></expression>
+		</element>
+		<element kind="textField" uuid="0e4a22b1-a580-422c-b025-3a6be6ad2c32" x="480" y="40" width="70" height="16">
+			<expression><![CDATA[$P{horaReporte}]]></expression>
+		</element>
+		<element kind="staticText" uuid="d1b1f923-32a2-40e1-86d6-9cf5f9a250f5" x="0" y="60" width="550" height="20" fontSize="11.0" bold="true" hTextAlign="Center">
+			<text><![CDATA[Solicitud de Atención de Problemas de Alcance General]]></text>
+		</element>
+	</title>
+	<detail>
+		<band height="557" splitType="Stretch">
+			<element kind="rectangle" uuid="1d1bad98-c314-4aab-8f39-4d6f2e2bf8c3" x="0" y="0" width="552" height="550"/>
+			<element kind="staticText" uuid="15bf4d50-97f1-43dd-bed9-c6dba12b3006" x="303" y="2" width="167" height="12" fontSize="9.0">
+				<text><![CDATA[CÓDIGO DE SOLICITUD N]]></text>
+				<property name="com.jaspersoft.studio.unit.height" value="px"/>
+			</element>
+			<element kind="textField" uuid="568887af-deca-464a-b59b-320b46b01cb0" x="430" y="2" width="120" height="12" fontSize="9.0" bold="true">
+				<expression><![CDATA[$P{codigoSolicitud}]]></expression>
+				<property name="com.jaspersoft.studio.unit.height" value="px"/>
+			</element>
+			<element kind="staticText" uuid="4aa3be86-1c70-4bb3-9f96-aa726972eb93" x="10" y="30" width="120" height="12" fontSize="9.0">
+				<text><![CDATA[N° SUMINISTRO]]></text>
+				<property name="com.jaspersoft.studio.unit.height" value="px"/>
+			</element>
+			<element kind="staticText" uuid="223a417f-0ac6-4553-bd18-b77171af3f42" x="10" y="42" width="280" height="12" fontSize="9.0">
+				<text><![CDATA[MODALIDAD DE ATENCIÓN DE LA SOLICITUD]]></text>
+				<property name="com.jaspersoft.studio.unit.height" value="px"/>
+			</element>
+			<element kind="staticText" uuid="3ff71af6-5f2c-40b7-85f0-7d6370a5d5af" x="10" y="59" width="240" height="12" fontSize="9.0">
+				<text><![CDATA[MOMENTO DE REGISTRO DE SOLICITUD]]></text>
+				<property name="com.jaspersoft.studio.unit.height" value="px"/>
+			</element>
+			<element kind="staticText" uuid="53e0aaa3-0bc6-4d4f-9ad6-1bef87f096d0" x="10" y="74" width="270" height="12" fontSize="9.0">
+				<text><![CDATA[NOMBRE DEL SOLICITANTE O REPRESENTANTE]]></text>
+				<property name="com.jaspersoft.studio.unit.height" value="px"/>
+			</element>
+			<element kind="staticText" uuid="775424ef-b0f1-4419-9d2a-454ff17601e0" x="270" y="59" width="100" height="12" fontSize="9.0">
+				<text><![CDATA[FECHA HORA:]]></text>
+				<property name="com.jaspersoft.studio.unit.height" value="px"/>
+			</element>
+			<element kind="staticText" uuid="961dbc61-c1f8-4765-9a93-e4c91f6f6e5e" x="420" y="59" width="100" height="12" fontSize="9.0">
+				<text><![CDATA[HORA:]]></text>
+				<property name="com.jaspersoft.studio.unit.height" value="px"/>
+			</element>
+			<element kind="textField" uuid="fc90bc07-fbd7-43bf-b361-ed0bb119788a" x="100" y="30" width="130" height="12" fontSize="9.0" bold="true">
+				<expression><![CDATA[$P{numeroSuministro}]]></expression>
+				<property name="com.jaspersoft.studio.unit.height" value="px"/>
+			</element>
+			<element kind="textField" uuid="ecc091fa-68af-4a4d-922d-08b6c1a035b6" x="239" y="42" width="170" height="12" fontSize="9.0" bold="true">
+				<expression><![CDATA[$P{modalidadAtencion}]]></expression>
+				<property name="com.jaspersoft.studio.unit.height" value="px"/>
+			</element>
+			<element kind="textField" uuid="afbb68f2-ac31-44c0-8c19-52c805f56a9c" x="340" y="59" width="90" height="12" fontSize="9.0" bold="true">
+				<expression><![CDATA[$P{momentoRegistro}]]></expression>
+				<property name="com.jaspersoft.studio.unit.height" value="px"/>
+			</element>
+			<element kind="textField" uuid="9b3c4048-f402-48ef-b0e7-c8b880d53873" x="460" y="59" width="90" height="12" fontSize="9.0" bold="true">
+				<expression><![CDATA[$P{horaRegistro}]]></expression>
+				<property name="com.jaspersoft.studio.unit.height" value="px"/>
+			</element>
+			<element kind="textField" uuid="8a89814d-91b5-4a1d-b041-37fb362c9f5d" x="10" y="87" width="540" height="12" fontSize="9.0" bold="true">
+				<expression><![CDATA[$P{nombreSolicitante}]]></expression>
+				<property name="com.jaspersoft.studio.unit.height" value="px"/>
+			</element>
+			<element kind="staticText" uuid="95570500-5f50-4d4b-bcdb-fd5031790d89" mode="Opaque" x="0" y="100" width="180" height="12" backcolor="#ADACAC" fontSize="9.0" bold="false" hTextAlign="Center" vTextAlign="Middle">
+				<text><![CDATA[Apellido Paterno]]></text>
+				<property name="com.jaspersoft.studio.unit.height" value="px"/>
+				<box>
+					<pen lineWidth="0.5"/>
+				</box>
+			</element>
+			<element kind="staticText" uuid="41d6e594-295b-42d7-9751-7e896ddf98db" mode="Opaque" x="180" y="100" width="180" height="12" backcolor="#ADACAC" fontSize="9.0" bold="false" hTextAlign="Center" vTextAlign="Middle">
+				<text><![CDATA[Apellido Materno]]></text>
+				<property name="com.jaspersoft.studio.unit.height" value="px"/>
+				<box>
+					<pen lineWidth="0.5"/>
+				</box>
+			</element>
+			<element kind="staticText" uuid="0a0602da-ffde-4842-91ec-3016542ed037" mode="Opaque" x="360" y="100" width="192" height="12" backcolor="#ADACAC" fontSize="9.0" bold="false" hTextAlign="Center" vTextAlign="Middle">
+				<text><![CDATA[Nombres]]></text>
+				<property name="com.jaspersoft.studio.unit.height" value="px"/>
+				<box>
+					<pen lineWidth="0.5"/>
+				</box>
+			</element>
+			<element kind="staticText" uuid="d834ba7c-666f-42c8-a1e8-566318b66769" x="10" y="114" width="300" height="12" fontSize="9.0">
+				<text><![CDATA[NÚMERO DE DOCUMENTO DE IDENTIDAD(DNI, LE, CI)]]></text>
+				<property name="com.jaspersoft.studio.unit.height" value="px"/>
+			</element>
+			<element kind="staticText" uuid="b13dc51b-07dc-494a-94b6-5e833969badc" x="10" y="127" width="110" height="12" fontSize="9.0">
+				<text><![CDATA[RAZÓN SOCIAL]]></text>
+				<property name="com.jaspersoft.studio.unit.height" value="px"/>
+			</element>
+			<element kind="staticText" uuid="e3c62353-9bff-450a-90b4-9df687f5013f" x="10" y="141" width="160" height="12" fontSize="9.0">
+				<text><![CDATA[DATOS DEL SOLICITANTE]]></text>
+				<property name="com.jaspersoft.studio.unit.height" value="px"/>
+			</element>
+			<element kind="textField" uuid="56355abb-b030-4b97-bed6-851aa78f8f55" x="270" y="114" width="280" height="12" fontSize="9.0" bold="true">
+				<expression><![CDATA[$P{numeroDocumento}]]></expression>
+				<property name="com.jaspersoft.studio.unit.height" value="px"/>
+			</element>
+			<element kind="textField" uuid="37beec14-4914-463c-b783-9b1f72d8fd80" x="100" y="127" width="450" height="12" fontSize="9.0" bold="true">
+				<expression><![CDATA[$P{razonSocial}]]></expression>
+				<property name="com.jaspersoft.studio.unit.height" value="px"/>
+			</element>
+			<element kind="staticText" uuid="88631076-bec9-44ec-b13e-d298dce1c188" mode="Opaque" x="10" y="166" width="350" height="12" backcolor="#ADACAC" fontSize="9.0" bold="false" hTextAlign="Center" vTextAlign="Middle">
+				<text><![CDATA[(Calle, Jiron, Avenida ) ]]></text>
+				<property name="com.jaspersoft.studio.unit.height" value="px"/>
+				<box>
+					<pen lineWidth="0.5"/>
+				</box>
+			</element>
+			<element kind="staticText" uuid="90685bcc-8005-4ff1-a8b4-cfa6d18bce69" mode="Opaque" x="360" y="166" width="63" height="12" backcolor="#ADACAC" fontSize="9.0" bold="false" hTextAlign="Center" vTextAlign="Middle">
+				<text><![CDATA[N]]></text>
+				<property name="com.jaspersoft.studio.unit.height" value="px"/>
+				<box>
+					<pen lineWidth="0.5"/>
+				</box>
+			</element>
+			<element kind="staticText" uuid="d2c2a709-086b-4e9e-ac7e-568b442e1db1" mode="Opaque" x="423" y="166" width="63" height="12" backcolor="#ADACAC" fontSize="9.0" bold="false" hTextAlign="Center" vTextAlign="Middle">
+				<text><![CDATA[Mz]]></text>
+				<property name="com.jaspersoft.studio.unit.height" value="px"/>
+				<box>
+					<pen lineWidth="0.5"/>
+				</box>
+			</element>
+			<element kind="staticText" uuid="effffcdf-982d-4b80-9c7c-08a3e7a067f6" mode="Opaque" x="486" y="166" width="64" height="12" backcolor="#ADACAC" fontSize="9.0" bold="false" hTextAlign="Center" vTextAlign="Middle">
+				<text><![CDATA[Lote]]></text>
+				<property name="com.jaspersoft.studio.unit.width" value="px"/>
+				<property name="com.jaspersoft.studio.unit.height" value="px"/>
+				<box>
+					<pen lineWidth="0.5"/>
+				</box>
+			</element>
+			<element kind="staticText" uuid="34f17ff5-7faf-4ba1-bc94-28e0669faa86" mode="Opaque" x="180" y="190" width="180" height="12" backcolor="#ADACAC" fontSize="9.0" bold="false" hTextAlign="Center" vTextAlign="Middle">
+				<text><![CDATA[Provincia]]></text>
+				<property name="com.jaspersoft.studio.unit.height" value="px"/>
+				<box>
+					<pen lineWidth="0.5"/>
+				</box>
+			</element>
+			<element kind="staticText" uuid="6b31d16b-d54a-4a7a-bdf8-e530c2c6a245" mode="Opaque" x="360" y="190" width="190" height="12" backcolor="#ADACAC" fontSize="9.0" bold="false" hTextAlign="Center" vTextAlign="Middle">
+				<text><![CDATA[Distrito]]></text>
+				<property name="com.jaspersoft.studio.unit.height" value="px"/>
+				<box>
+					<pen lineWidth="0.5"/>
+				</box>
+			</element>
+			<element kind="staticText" uuid="d8ccd87e-4eb4-48cc-a703-16d897e27036" mode="Opaque" x="10" y="190" width="170" height="12" backcolor="#ADACAC" fontSize="9.0" bold="false" hTextAlign="Center" vTextAlign="Middle">
+				<text><![CDATA[(Urbanización, barrio)]]></text>
+				<property name="com.jaspersoft.studio.unit.height" value="px"/>
+				<box>
+					<pen lineWidth="0.5"/>
+				</box>
+			</element>
+			<element kind="textField" uuid="8402ee56-33b0-47a3-b097-da1f4321851b" x="180" y="178" width="180" height="12" fontSize="9.0" bold="true" hTextAlign="Center" vTextAlign="Middle">
+				<expression><![CDATA[$P{provincia}]]></expression>
+				<property name="com.jaspersoft.studio.unit.height" value="px"/>
+				<box>
+					<topPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+					<leftPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<bottomPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+					<rightPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+				</box>
+			</element>
+			<element kind="textField" uuid="2baa4855-763c-4d4b-a4ed-b1a9bb893b67" x="360" y="178" width="190" height="12" fontSize="9.0" bold="true" hTextAlign="Center" vTextAlign="Middle">
+				<expression><![CDATA[$P{distrito}]]></expression>
+				<property name="com.jaspersoft.studio.unit.height" value="px"/>
+				<box>
+					<topPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+					<leftPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<bottomPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+					<rightPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+				</box>
+			</element>
+			<element kind="textField" uuid="4730e617-83e9-4ffc-b816-c6f7c2e8287e" x="10" y="154" width="350" height="12" fontSize="9.0" bold="true" hTextAlign="Center" vTextAlign="Middle">
+				<expression><![CDATA[$P{direccion}]]></expression>
+				<property name="com.jaspersoft.studio.unit.height" value="px"/>
+				<box>
+					<topPen lineWidth="0.5"/>
+					<leftPen lineWidth="0.5"/>
+					<rightPen lineWidth="0.5"/>
+				</box>
+			</element>
+			<element kind="textField" uuid="9511281f-5baa-4983-9bfc-90eff4a20ccc" x="10" y="202" width="170" height="12" fontSize="9.0" bold="true" hTextAlign="Center" vTextAlign="Middle">
+				<expression><![CDATA[$P{numeroMedidor}]]></expression>
+				<property name="com.jaspersoft.studio.unit.height" value="px"/>
+				<box>
+					<topPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+					<leftPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<bottomPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+					<rightPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+				</box>
+			</element>
+			<element kind="staticText" uuid="59da3c99-e6ef-414e-b9df-d8fbbefeab99" mode="Opaque" x="10" y="214" width="170" height="12" backcolor="#ADACAC" fontSize="9.0" bold="false" hTextAlign="Center" vTextAlign="Middle">
+				<text><![CDATA[Nro. Medidor]]></text>
+				<property name="com.jaspersoft.studio.unit.height" value="px"/>
+				<box>
+					<pen lineWidth="0.5"/>
+				</box>
+			</element>
+			<element kind="textField" uuid="4c0c1ff5-55c5-4f24-96f9-478829b1063b" x="180" y="202" width="180" height="12" fontSize="9.0" bold="true" hTextAlign="Center" vTextAlign="Middle">
+				<expression><![CDATA[$P{telefonoCelular}]]></expression>
+				<property name="com.jaspersoft.studio.unit.height" value="px"/>
+				<box>
+					<topPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+					<leftPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<bottomPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+					<rightPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+				</box>
+			</element>
+			<element kind="staticText" uuid="15ed9503-28a0-4d29-b022-3254a1afb5ed" mode="Opaque" x="180" y="214" width="180" height="12" backcolor="#ADACAC" fontSize="9.0" bold="false" hTextAlign="Center" vTextAlign="Middle">
+				<text><![CDATA[Teléfono / Celular]]></text>
+				<property name="com.jaspersoft.studio.unit.height" value="px"/>
+				<box>
+					<pen lineWidth="0.5"/>
+				</box>
+			</element>
+			<element kind="textField" uuid="161a518f-b953-476e-bcb5-50630886e009" x="360" y="202" width="190" height="12" fontSize="9.0" bold="true" hTextAlign="Center" vTextAlign="Middle">
+				<expression><![CDATA[$P{correoElectronico}]]></expression>
+				<property name="com.jaspersoft.studio.unit.height" value="px"/>
+				<box>
+					<topPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+					<leftPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<bottomPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+					<rightPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+				</box>
+			</element>
+			<element kind="staticText" uuid="8d0a4381-15b5-4d1b-80c3-e1a6502bd711" mode="Opaque" x="360" y="214" width="190" height="12" backcolor="#ADACAC" fontSize="9.0" bold="false" hTextAlign="Center" vTextAlign="Middle">
+				<text><![CDATA[Correo Electrónico]]></text>
+				<property name="com.jaspersoft.studio.unit.height" value="px"/>
+				<box>
+					<pen lineWidth="0.5"/>
+				</box>
+			</element>
+			<element kind="staticText" uuid="9d3276ac-580e-47f1-9c86-2c7bc721f20f" x="10" y="229" width="202" height="12" fontSize="9.0">
+				<text><![CDATA[INFORMACIÓN DE LA SOLICITUD]]></text>
+				<property name="com.jaspersoft.studio.unit.height" value="px"/>
+			</element>
+			<element kind="staticText" uuid="1cdb523b-bfc8-4668-800c-908f33877839" x="10" y="241" width="110" height="12" fontSize="9.0">
+				<text><![CDATA[Tipo de problema]]></text>
+				<property name="com.jaspersoft.studio.unit.height" value="px"/>
+			</element>
+			<element kind="staticText" uuid="6dd8a2ef-fee1-4bbe-b09c-a74cfcacffe0" x="10" y="253" width="310" height="12" fontSize="9.0">
+				<text><![CDATA[BREVE DESCRIPCIÓN DEL PROBLEMA PRESENTADO]]></text>
+				<property name="com.jaspersoft.studio.unit.height" value="px"/>
+			</element>
+			<element kind="textField" uuid="370d088e-3c13-4f59-b412-9e9c044fd57b" x="90" y="241" width="300" height="12" fontSize="9.0" bold="true" hTextAlign="Left" vTextAlign="Middle">
+				<expression><![CDATA[$P{servicio}]]></expression>
+				<property name="com.jaspersoft.studio.unit.height" value="px"/>
+			</element>
+			<element kind="textField" uuid="ff77615a-7d2c-4af6-87f0-137a97b14d91" x="10" y="266" width="534" height="46" fontSize="9.0" bold="true" hTextAlign="Left" vTextAlign="Top">
+				<expression><![CDATA[$P{informacionSolicitud}]]></expression>
+				<property name="com.jaspersoft.studio.unit.height" value="px"/>
+			</element>
+			<element kind="staticText" uuid="562ac670-b6b9-43fe-bba2-22b686857c4f" mode="Opaque" x="0" y="313" width="552" height="12" backcolor="#ADACAC" fontSize="9.0" bold="false" hTextAlign="Left" vTextAlign="Middle">
+				<text><![CDATA[PROBLEMAS OPERACIONALES]]></text>
+				<property name="com.jaspersoft.studio.unit.height" value="px"/>
+				<box>
+					<pen lineWidth="0.5"/>
+				</box>
+			</element>
+			<element kind="staticText" uuid="2acba3d1-5e9c-4e36-88cd-12220e9d1b98" x="0" y="327" width="62" height="12" fontSize="7.0" hTextAlign="Center" vTextAlign="Middle">
+				<text><![CDATA[OP-1]]></text>
+				<property name="com.jaspersoft.studio.unit.height" value="px"/>
+			</element>
+			<element kind="staticText" uuid="d8f89b6e-c0f0-4bd4-bb5a-3740ddd783e0" x="65" y="327" width="489" height="12" fontSize="7.0" hTextAlign="Left" vTextAlign="Middle">
+				<text><![CDATA[Obras inconclusas (vereda pendiente, calzada pendiente)]]></text>
+				<property name="com.jaspersoft.studio.unit.height" value="px"/>
+				<property name="com.jaspersoft.studio.unit.x" value="px"/>
+			</element>
+			<element kind="staticText" uuid="5fc3970e-ccee-4be5-a1fc-e672e5393083" x="65" y="341" width="489" height="19" fontSize="7.0" hTextAlign="Left" vTextAlign="Middle">
+				<text><![CDATA[Fugas en la red de agua potable e inundaciones (roturas de tuberías en redes matriz y secundaria, fuga de agua en vereda o en calzada)]]></text>
+				<property name="com.jaspersoft.studio.unit.x" value="px"/>
+			</element>
+			<element kind="staticText" uuid="1ebcc695-b14d-4327-b05d-1a2f1f94eef8" x="0" y="341" width="62" height="19" fontSize="7.0" hTextAlign="Center" vTextAlign="Middle">
+				<text><![CDATA[OP-2]]></text>
+				<property name="com.jaspersoft.studio.unit.height" value="px"/>
+			</element>
+			<element kind="staticText" uuid="903a44a3-1521-4fb9-9d2d-d527fa5cfcea" x="65" y="360" width="489" height="19" fontSize="7.0" hTextAlign="Left" vTextAlign="Middle">
+				<text><![CDATA[Desbordes en la red de alcantarillado (rotura de tubería)]]></text>
+				<property name="com.jaspersoft.studio.unit.x" value="px"/>
+			</element>
+			<element kind="staticText" uuid="c70cae89-2bd7-441e-9b9a-aceabbd68e04" x="0" y="360" width="62" height="19" fontSize="7.0" hTextAlign="Center" vTextAlign="Middle">
+				<text><![CDATA[OP-3]]></text>
+			</element>
+			<element kind="staticText" uuid="a3c0d7f8-28e6-4452-b4db-c63928d825c1" x="65" y="377" width="489" height="19" fontSize="7.0" hTextAlign="Left" vTextAlign="Middle">
+				<text><![CDATA[Atoro en conexión de alcantarillado e inundaciones (taponamiento de conexiones en una zona, taponamiento con desborde en la calle)]]></text>
+				<property name="com.jaspersoft.studio.unit.x" value="px"/>
+			</element>
+			<element kind="staticText" uuid="08c711a6-1887-4e99-8900-be23cbb5d8e7" x="0" y="377" width="62" height="19" fontSize="7.0" hTextAlign="Center" vTextAlign="Middle">
+				<text><![CDATA[OP-4]]></text>
+			</element>
+			<element kind="staticText" uuid="04e235a0-95b8-4e87-9ac6-164d377d39d1" x="65" y="398" width="489" height="24" fontSize="7.0" hTextAlign="Left" vTextAlign="Middle">
+				<text><![CDATA[Cortes del servicio (efectuar cortes del servicio no programados, no cumplir con horario de abastecimiento injustificadamente no informar a los usuarios sobre los casos fortuitos o de fuerza mayor)]]></text>
+				<property name="com.jaspersoft.studio.unit.height" value="px"/>
+				<property name="com.jaspersoft.studio.unit.x" value="px"/>
+			</element>
+			<element kind="staticText" uuid="eb8515c1-de20-441d-90d0-68acdbeaf54e" x="0" y="398" width="62" height="24" fontSize="7.0" hTextAlign="Center" vTextAlign="Middle">
+				<text><![CDATA[OP-5]]></text>
+				<property name="com.jaspersoft.studio.unit.height" value="px"/>
+			</element>
+			<element kind="staticText" uuid="12fb652c-1e51-47ff-9357-f61f6b77803c" x="65" y="425" width="489" height="35" fontSize="7.0" hTextAlign="Left" vTextAlign="Middle">
+				<text><![CDATA[Falta de accesorios de seguridad (mantener por mas de 24 horas abierto el buzon del sistema de alcantarillado, pozo abierto, falta de tapa de buzón falta de tapa de registro, falta de tapa de medidor, falta de conexión de agua, ausencia de vallas de señalización y cintas de seguridad donde sea necesario por ejecución de actividades de mantenimiento de los sistemas u obras relacionadas a la prestación de los servicios)]]></text>
+				<property name="com.jaspersoft.studio.unit.height" value="px"/>
+				<property name="com.jaspersoft.studio.unit.x" value="px"/>
+			</element>
+			<element kind="staticText" uuid="af952a47-1da2-4ff1-be48-bd3934c19c98" x="0" y="425" width="62" height="35" fontSize="7.0" hTextAlign="Center" vTextAlign="Middle">
+				<text><![CDATA[OP-6]]></text>
+				<property name="com.jaspersoft.studio.unit.height" value="px"/>
+			</element>
+			<element kind="staticText" uuid="c696db2f-5d74-4011-be37-93e8d4d501a0" x="65" y="463" width="489" height="12" fontSize="7.0" hTextAlign="Left" vTextAlign="Middle">
+				<text><![CDATA[Seguridad: Emanaciones del sistema de alcantarillado]]></text>
+				<property name="com.jaspersoft.studio.unit.height" value="px"/>
+				<property name="com.jaspersoft.studio.unit.x" value="px"/>
+			</element>
+			<element kind="staticText" uuid="7f89355b-d05c-408e-9a76-77c7f2229ff9" x="0" y="463" width="62" height="12" fontSize="7.0" hTextAlign="Center" vTextAlign="Middle">
+				<text><![CDATA[OP-7]]></text>
+				<property name="com.jaspersoft.studio.unit.height" value="px"/>
+			</element>
+			<element kind="staticText" uuid="a7a19165-25f7-4db8-9e91-0384fd7090d8" x="0" y="480" width="180" height="12" fontSize="7.0" hTextAlign="Center" vTextAlign="Middle">
+				<text><![CDATA[Nota : Lista de problemas es referencial]]></text>
+				<property name="com.jaspersoft.studio.unit.height" value="px"/>
+			</element>
+			<element kind="staticText" uuid="f04ae15a-1d6c-4ed0-8bf0-05747352162e" x="4" y="494" width="190" height="12" fontSize="9.0">
+				<text><![CDATA[CONFORMIDAD DEL SOLICITANTE]]></text>
+				<property name="com.jaspersoft.studio.unit.height" value="px"/>
+			</element>
+			<element kind="staticText" uuid="4462ece5-4236-48d9-8f7f-05fee17e3495" x="4" y="506" width="540" height="34" fontSize="9.0">
+				<text><![CDATA[Mediante el presente, yo............................................................... identificado con DNI Nro........................................ declaro estar conforme con la solución de la EPS ...................... al problema presentado, descrito en la presente solicitud
+]]></text>
+				<property name="com.jaspersoft.studio.unit.height" value="px"/>
+			</element>
+			<element kind="line" uuid="e2e637cc-13e4-494a-a931-1e983be5b400" x="62" y="329" width="1" height="149">
+				<property name="com.jaspersoft.studio.unit.width" value="px"/>
+			</element>
+			<element kind="line" uuid="057efcbc-b1a7-4651-9502-02b9685fe854" x="0" y="341" width="552" height="1">
+				<property name="com.jaspersoft.studio.unit.width" value="px"/>
+			</element>
+			<element kind="line" uuid="eeff4b3e-fe9a-44c1-afd6-33dfe1c4c02d" x="0" y="359" width="552" height="1">
+				<property name="com.jaspersoft.studio.unit.width" value="px"/>
+			</element>
+			<element kind="line" uuid="5ddea4d7-0c58-4bb4-80e9-56cc9cdfdfb2" x="0" y="377" width="552" height="1">
+				<property name="com.jaspersoft.studio.unit.width" value="px"/>
+			</element>
+			<element kind="line" uuid="6c2cc55a-aae2-4547-a6e7-791b5f0dba30" x="0" y="396" width="552" height="1">
+				<property name="com.jaspersoft.studio.unit.width" value="px"/>
+			</element>
+			<element kind="line" uuid="9cbb93bf-67ca-4e68-86c5-d689a54e962d" x="0" y="423" width="552" height="1">
+				<property name="com.jaspersoft.studio.unit.width" value="px"/>
+			</element>
+			<element kind="line" uuid="1c34f7d9-ba7e-4e07-84ea-680b99b3c0e8" x="0" y="461" width="552" height="1">
+				<property name="com.jaspersoft.studio.unit.width" value="px"/>
+			</element>
+			<element kind="line" uuid="815100a6-8e25-4c91-8eff-3a215d60dfe2" x="0" y="477" width="552" height="1">
+				<property name="com.jaspersoft.studio.unit.width" value="px"/>
+			</element>
+			<element kind="rectangle" uuid="3684df9d-99db-41da-a866-fb64a1c74163" x="360" y="154" width="63" height="12">
+				<pen lineWidth="0.25"/>
+			</element>
+			<element kind="rectangle" uuid="634cdf71-e81d-434b-bedd-f5815dd427a2" x="423" y="154" width="63" height="12">
+				<pen lineWidth="0.25"/>
+			</element>
+			<element kind="rectangle" uuid="44375310-0fc8-41fd-a957-ce408253b615" x="486" y="154" width="64" height="12">
+				<pen lineWidth="0.25"/>
+			</element>
+			<element kind="rectangle" uuid="814215c7-bb41-4a7b-ac77-41e9f49b9b79" x="10" y="178" width="170" height="12">
+				<pen lineWidth="0.25"/>
+			</element>
+		</band>
+	</detail>
+</jasperReport>

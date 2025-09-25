@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Actualización de Contraseña</title>
+  </head>
+  <body style="margin:0; padding:0; background-color:#ffffff; font-family:Arial, sans-serif;">
+    <table width="100%" cellpadding="0" cellspacing="0" border="0">
+      <tr>
+        <td width="70" th:style="'border-top-right-radius:20px; border-bottom-right-radius:20px; background-color:' + ${color}"></td>
+        <td style="padding:30px 25px;">
+          <table width="100%" cellpadding="0" cellspacing="0" style="max-width: 420px;">
+            <tr>
+              <td>
+                <img src="cid:empresaIcon" alt="Logo" width="130" height="auto" style="margin-bottom:20px;" />
+                <h3 style="font-weight:700; font-size:20px; margin-bottom:15px; color:#000;">Actualización de Contraseña</h3>
+                <p style="font-size:14px; color:#333; line-height:1.5;">Hola, [[${nombre}]]</p>
+                <p style="font-size:14px; color:#333; line-height:1.5;">
+                  Le informamos que se ha actualizado su contraseña de acceso a la plataforma de [[${empresaNombre}]], conforme a solicitud o procedimiento administrativo.
+                </p>
+                <p style="font-size:14px; color:#333; line-height:1.5;">
+                  A continuación, encontrará sus nuevas credenciales de acceso:
+                </p>
+
+                <table cellpadding="0" cellspacing="0" border="0" width="100%" style="background:#e0f7fa; border:1px solid #00C1D5; border-radius:6px; padding:10px; font-size:14px; color:#000; margin:20px 0;">
+                  <tr>
+                    <td class="" style="padding:10px; text-align: center;">
+                      Usuario: [[${usuarioNombre}]]<br />
+                      Contraseña temporal: [[${contraseniaTemporal}]]
+                    </td>
+                  </tr>
+                </table>
+
+                <p style="font-size:14px; color:#333; line-height:1.5;">
+                  Le recomendamos ingresar lo antes posible al sistema y modificar su contraseña temporal por una personalizada para garantizar la seguridad de su cuenta.
+                </p>
+
+                <table cellpadding="0" cellspacing="0" border="0" style="margin-top:20px; margin: 0 auto;">
+                  <tr>
+                    <td align="center" th:style="'padding:12px 20px; border-radius:6px; background-color:' + ${color}">
+                      <a href="http://localhost:4200/" style="font-size:14px; font-weight:600; color:#ffffff; text-decoration:none; display:inline-block;">
+                        Accede a la Plataforma
+                      </a>
+                    </td>
+                  </tr>
+                </table>
+
+                <table width="100%" cellpadding="0" cellspacing="0" style="margin-top:25px;">
+                  <tr>
+                    <td style="background-color:#fff8e1; border-left:4px solid #fbc02d; padding:10px 12px; font-size:13px; color:#333; border-radius:4px;">
+                      ⚠️ Importante: Si usted no solicitó esta actualización o no reconoce esta acción, por favor comuníquese de inmediato con nuestro equipo de soporte.
+                    </td>
+                  </tr>
+                </table>
+
+                <p style="font-size:13px; color:#555; margin-top:40px;">
+                  Saludos cordiales,<br />
+                  Equipo de Soporte<br />
+                  [[${empresaNombre}]]
+                </p>
+              </td>
+            </tr>
+          </table>
+        </td>
+      </tr>
+    </table>
+  </body>
+</html>

@@ -1,0 +1,140 @@
+stages:
+  - desarrollo
+  - desarrollo_jar
+  - desarrollo_docker
+  - qa
+  - qa_jar
+  - qa_docker
+  - uat
+  - uat_jar
+  - uat_docker
+
+UPD_Desarrollo:
+  stage: desarrollo
+  tags:
+    - desarrollo_otass
+  script:
+    - echo "Obteniendo cambios"
+    - cd $RUTA_DK_SPRING_DES
+    - sudo git pull origin desarrollo
+  only:
+    - desarrollo
+    
+Construyendo_Jar:
+  stage: desarrollo_jar
+  tags:
+    - desarrollo_otass
+  script:
+    - cd $RUTA_DK_SPRING_DES
+    - echo "Construyendo proyecto jar en desarrollo"
+    - sudo mvn clean install
+    - sudo mvn clean package
+    #Ejecucion de sonarqube
+    - sudo python3 sonar.py
+  only:
+    - desarrollo
+
+Docker_Run:
+  stage: desarrollo_docker
+  tags:
+    - desarrollo_otass
+  script:
+    # Ejecutar docker run o docker exec según lo que necesites
+    - cd $RUTA_DK_SPRING_DES
+    - echo "Deteniendo y eliminando contenedor existente"
+    - docker stop otass-back
+    - docker rm otass-back
+    - echo "Construyendo imagen del contenedor"
+    - docker build -t otass-back .
+    - docker images
+    - echo "Iniciando contenedor"
+    - docker run --name otass-back -d -p 8090:8090 otass-back:latest
+  only:
+    - desarrollo
+    
+
+#ENTORNO DE QA
+UPD_QA:
+  stage: qa
+  tags:
+    - qa_otass
+  script:
+    # Ejecutar el git pull directamente dentro del contenedor
+    - echo "Obteniendo cambios"
+    - cd $RUTA_DK_SPRING_QA
+    - sudo git pull origin qa
+  only:
+    - qa
+    
+Construyendo_Jar_QA:
+  stage: qa_jar
+  tags:
+    - qa_otass
+  script:
+    - cd $RUTA_DK_SPRING_QA
+    - echo "Construyendo proyecto jar en QA"
+    - sudo mvn clean install
+    - sudo mvn clean package
+  only:
+    - qa
+
+Docker_Run_QA:
+  stage: qa_docker
+  tags:
+    - qa_otass
+  script:
+    # Ejecutar docker run o docker exec según lo que necesites
+    - cd $RUTA_DK_SPRING_QA
+    - echo "Deteniendo y eliminando contenedor existente"
+    - docker stop otass-back-qa
+    - docker rm otass-back-qa
+    - echo "Construyendo imagen del contenedor"
+    - docker build -t otass-back-qa .
+    - docker images
+    - echo "Iniciando contenedor"
+    - docker run --name otass-back-qa -d -p 8091:8091 otass-back-qa:latest
+  only:
+    - qa
+
+#ENTORNO DE UAT
+UPD_UAT:
+  stage: uat
+  tags:
+    - uat_otass
+  script:
+    # Ejecutar el git pull directamente dentro del contenedor
+    - echo "Obteniendo cambios"
+    - cd $RUTA_DK_SPRING_UAT
+    - sudo git pull origin uat
+  only:
+    - uat
+    
+Construyendo_Jar_UAT:
+  stage: uat_jar
+  tags:
+    - uat_otass
+  script:
+    - cd $RUTA_DK_SPRING_UAT
+    - echo "Construyendo proyecto jar en UAT"
+    - sudo mvn clean install
+    - sudo mvn clean package
+  only:
+    - uat
+
+Docker_Run_UAT:
+  stage: uat_docker
+  tags:
+    - uat_otass
+  script:
+    # Ejecutar docker run o docker exec según lo que necesites
+    - cd $RUTA_DK_SPRING_UAT
+    - echo "Deteniendo y eliminando contenedor existente"
+    - docker stop otass-back-uat
+    - docker rm otass-back-uat
+    - echo "Construyendo imagen del contenedor"
+    - docker build -t otass-back-uat .
+    - docker images
+    - echo "Iniciando contenedor"
+    - docker run --name otass-back-uat -d -p 8092:8092 otass-back-uat:latest
+  only:
+    - uat

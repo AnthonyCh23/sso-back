@@ -1,0 +1,178 @@
+<!-- Created with Jaspersoft Studio version 7.0.0.final using JasperReports Library version 7.0.0-b478feaa9aab4375eba71de77b4ca138ad2f62aa  -->
+<jasperReport name="ReporteResolucionAverias" language="java" pageWidth="1160" pageHeight="842" columnWidth="1160" leftMargin="0" rightMargin="0" topMargin="20" bottomMargin="20" uuid="a1b2c3d4-e5f6-7890-abcd-1234567890ab">
+	<property name="net.sf.jasperreports.export.xlsx.exclude.origin.band.1" value="none"/>
+	<property name="net.sf.jasperreports.export.xls.ignoreGraphics" value="false"/>
+	<property name="net.sf.jasperreports.export.xlsx.ignoreGraphics" value="false"/>
+	<property name="net.sf.jasperreports.export.xls.detectCellType" value="true"/>
+	<property name="net.sf.jasperreports.export.xlsx.detectCellType" value="true"/>
+	<parameter name="tiempoMedioResolucion" class="java.lang.String"/>
+	<parameter name="usuarioReporte" class="java.lang.String"/>
+	<parameter name="fechaReporte" class="java.lang.String"/>
+	<parameter name="horaReporte" class="java.lang.String"/>
+	<parameter name="logo" class="java.awt.Image"/>
+	<field name="numeroOrden" class="java.lang.String"/>
+	<field name="tipoOrden" class="java.lang.String"/>
+	<field name="zona" class="java.lang.String"/>
+	<field name="supervisor" class="java.lang.String"/>
+	<field name="fechaCreacionFormateada" class="java.lang.String"/>
+	<field name="fechaFinalizacionFormateada" class="java.lang.String"/>
+	<field name="servicio" class="java.lang.String"/>
+	<field name="tipoServicio" class="java.lang.String"/>
+	<field name="direccionIncidencia" class="java.lang.String"/>
+	<field name="tiempoResolucionHoras" class="java.lang.String"/>
+	<title height="80">
+		<element kind="image" uuid="d69f095d-5b7b-4f72-a67c-d894e2e2f8cb" x="20" y="0" width="100" height="60">
+			<expression><![CDATA[$P{logo}]]></expression>
+		</element>
+		<element kind="textField" uuid="f1e2e6c0-6d3b-4217-93cf-6ca387a09af9" x="110" y="45" width="900" height="20" fontSize="12.0" hTextAlign="Center" vTextAlign="Middle">
+			<expression><![CDATA["Tiempo medio de resolución: " + $P{tiempoMedioResolucion}]]></expression>
+		</element>
+		<element kind="textField" uuid="d42e73b6-9b97-4374-a3f2-98ad153cc7a8" x="900" y="0" width="260" height="20">
+			<expression><![CDATA["Usuario: " + $P{usuarioReporte}]]></expression>
+		</element>
+		<element kind="textField" uuid="b487c373-fa68-4e55-b478-836a93780e78" x="900" y="20" width="130" height="20">
+			<expression><![CDATA["Fecha: " + $P{fechaReporte}]]></expression>
+		</element>
+		<element kind="textField" uuid="27ce54db-98f5-4889-8bb1-863eb9abf7a0" x="1030" y="20" width="130" height="20">
+			<expression><![CDATA["Hora: " + $P{horaReporte}]]></expression>
+		</element>
+		<element kind="textField" uuid="6b35d4f7-c251-4884-8ffe-2d8bdd54369c" x="290" y="0" width="510" height="40" forecolor="#436FDE" fontName="Arial" fontSize="24.0" bold="true" hTextAlign="Center" vTextAlign="Middle">
+			<expression><![CDATA["Reporte de Resolución de Averías"]]></expression>
+		</element>
+	</title>
+	<columnHeader height="30">
+		<element kind="staticText" uuid="fd055106-e6f8-41f9-aa3f-5b355e373180" x="10" y="0" width="80" height="30" fontSize="9.0" hTextAlign="Center" vTextAlign="Middle">
+			<text><![CDATA[N° Orden]]></text>
+			<box padding="0">
+				<topPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+				<leftPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+				<bottomPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+				<rightPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+			</box>
+		</element>
+		<element kind="staticText" uuid="bc6e193c-0049-4fd4-bcde-eaf076ce3545" x="90" y="0" width="90" height="30" fontSize="9.0" hTextAlign="Center" vTextAlign="Middle">
+			<text><![CDATA[Tipo de orden]]></text>
+			<box>
+				<topPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+				<leftPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+				<bottomPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+				<rightPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+			</box>
+		</element>
+		<element kind="staticText" uuid="2bc903f4-bd14-44c5-87d8-4c22e5223081" x="180" y="0" width="110" height="30" fontSize="9.0" hTextAlign="Center" vTextAlign="Middle">
+			<text><![CDATA[Zona]]></text>
+			<box>
+				<topPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+				<leftPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+				<bottomPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+				<rightPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+			</box>
+		</element>
+		<element kind="staticText" uuid="fde8150a-829b-4659-a783-e3fce6881c11" x="290" y="0" width="120" height="30" fontSize="9.0" hTextAlign="Center" vTextAlign="Middle">
+			<text><![CDATA[Supervisor]]></text>
+			<box>
+				<topPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+				<leftPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+				<bottomPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+				<rightPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+			</box>
+		</element>
+		<element kind="staticText" uuid="e926c6c0-9974-464f-b8e7-c8af62ce4110" x="410" y="0" width="110" height="30" fontSize="9.0" hTextAlign="Center" vTextAlign="Middle">
+			<text><![CDATA[Fecha reporte]]></text>
+			<box>
+				<topPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+				<leftPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+				<bottomPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+				<rightPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+			</box>
+		</element>
+		<element kind="staticText" uuid="6f561b36-ef57-4833-991d-63556ef7e30e" x="520" y="0" width="110" height="30" fontSize="9.0" hTextAlign="Center" vTextAlign="Middle">
+			<text><![CDATA[Fecha ejecución]]></text>
+			<box>
+				<topPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+				<leftPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+				<bottomPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+				<rightPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+			</box>
+		</element>
+		<element kind="staticText" uuid="e3ff728d-e5f2-4cd7-a787-a8b43f3c96f8" x="630" y="0" width="130" height="30" fontSize="9.0" hTextAlign="Center" vTextAlign="Middle">
+			<text><![CDATA[Servicio]]></text>
+			<box>
+				<topPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+				<leftPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+				<bottomPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+				<rightPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+			</box>
+		</element>
+		<element kind="staticText" uuid="1af723b0-dacf-4eb9-a548-f873baa966e6" x="760" y="0" width="140" height="30" fontSize="9.0" hTextAlign="Center" vTextAlign="Middle">
+			<text><![CDATA[Tipo servicio]]></text>
+			<box>
+				<topPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+				<leftPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+				<bottomPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+				<rightPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+			</box>
+		</element>
+		<element kind="staticText" uuid="1c7f739c-970b-4b7b-a1d8-27611d848568" x="900" y="0" width="170" height="30" fontSize="9.0" hTextAlign="Center" vTextAlign="Middle">
+			<text><![CDATA[Dirección incidencia]]></text>
+			<box>
+				<topPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+				<leftPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+				<bottomPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+				<rightPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+			</box>
+		</element>
+		<element kind="staticText" uuid="58cd0969-4536-4d96-90cb-548ad9823204" x="1070" y="0" width="80" height="30" fontSize="9.0" hTextAlign="Center" vTextAlign="Middle">
+			<text><![CDATA[Tiempo resolución (hrs)]]></text>
+			<box>
+				<topPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+				<leftPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+				<bottomPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+				<rightPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+			</box>
+		</element>
+	</columnHeader>
+	<detail>
+		<band height="20">
+			<element kind="textField" uuid="38e573c6-b3fc-4688-81b2-d8d82bf43a74" x="10" y="0" width="80" height="20" fontSize="9.0" hTextAlign="Left" vTextAlign="Middle">
+				<expression><![CDATA[$F{numeroOrden}]]></expression>
+			</element>
+			<element kind="textField" uuid="ca53deb9-b0be-4a22-8d4e-6d15c9333917" x="90" y="0" width="90" height="20" fontSize="9.0" vTextAlign="Middle">
+				<paragraph lineSpacing="Single" lineSpacingSize="1.0"/>
+				<expression><![CDATA[$F{tipoOrden}]]></expression>
+			</element>
+			<element kind="textField" uuid="f682781b-7f7b-4320-a2e7-e3fd8c9dc601" x="180" y="0" width="110" height="20" fontSize="9.0" hTextAlign="Left" vTextAlign="Middle">
+				<expression><![CDATA[$F{zona}]]></expression>
+				<box padding="3"/>
+			</element>
+			<element kind="textField" uuid="f6c924c7-3cf1-49be-b222-ba6c7417495b" x="290" y="0" width="120" height="20" fontSize="9.0" hTextAlign="Left" vTextAlign="Middle">
+				<expression><![CDATA[$F{supervisor}]]></expression>
+				<box padding="3"/>
+			</element>
+			<element kind="textField" uuid="8048c8e2-953e-44d1-9f59-b5cf9c986350" x="410" y="0" width="110" height="20" fontSize="9.0" hTextAlign="Left" vTextAlign="Middle">
+				<expression><![CDATA[$F{fechaCreacionFormateada}]]></expression>
+				<box padding="3"/>
+			</element>
+			<element kind="textField" uuid="0519dbc0-2adb-48d2-ad37-defa4b61fd42" x="520" y="0" width="110" height="20" fontSize="9.0" hTextAlign="Left" vTextAlign="Middle">
+				<expression><![CDATA[$F{fechaFinalizacionFormateada}]]></expression>
+				<box padding="3"/>
+			</element>
+			<element kind="textField" uuid="e839a249-a3e6-45fc-ac74-12e199a38618" x="630" y="0" width="130" height="20" fontSize="9.0" hTextAlign="Left" vTextAlign="Middle">
+				<expression><![CDATA[$F{servicio}]]></expression>
+				<box padding="3"/>
+			</element>
+			<element kind="textField" uuid="0573bb95-9b4e-4253-81bd-713bf2400d7e" x="760" y="0" width="140" height="20" fontSize="9.0" hTextAlign="Left" vTextAlign="Middle">
+				<expression><![CDATA[$F{tipoServicio}]]></expression>
+				<box padding="3"/>
+			</element>
+			<element kind="textField" uuid="1799743e-d24f-4d4c-a026-c195bb1fa6ed" x="900" y="0" width="170" height="20" fontSize="9.0" hTextAlign="Left" vTextAlign="Middle">
+				<expression><![CDATA[$F{direccionIncidencia}]]></expression>
+				<box padding="3"/>
+			</element>
+			<element kind="textField" uuid="f8ff2f03-8485-4787-879e-aecb59685a7f" x="1070" y="0" width="80" height="20" fontSize="9.0" hTextAlign="Left" vTextAlign="Middle">
+				<expression><![CDATA[$F{tiempoResolucionHoras}]]></expression>
+				<box padding="3"/>
+			</element>
+		</band>
+	</detail>
+</jasperReport>

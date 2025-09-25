@@ -1,0 +1,195 @@
+<!-- Created with Jaspersoft Studio version 7.0.0.final using JasperReports Library version 7.0.0-b478feaa9aab4375eba71de77b4ca138ad2f62aa  -->
+<jasperReport name="ReporteDetallado" language="java" pageWidth="1200" pageHeight="842" columnWidth="1160" leftMargin="20" rightMargin="20" topMargin="20" bottomMargin="20" uuid="a1b2c3d4-e5f6-7890-abcd-123456789abc">
+	<property name="net.sf.jasperreports.export.xlsx.exclude.origin.band.1" value="none"/>
+	<parameter name="fechaDesde" class="java.lang.String"/>
+	<parameter name="fechaHasta" class="java.lang.String"/>
+	<parameter name="tipoTrabajo" class="java.lang.String"/>
+	<parameter name="cuadrilla" class="java.lang.String"/>
+	<parameter name="zonaGeografica" class="java.lang.String"/>
+	<parameter name="tipoCuadrilla" class="java.lang.String"/>
+	<parameter name="estado" class="java.lang.String"/>
+	<parameter name="eps" class="java.lang.String"/>
+	<parameter name="usuarioReporte" class="java.lang.String"/>
+	<parameter name="fechaReporte" class="java.lang.String"/>
+	<parameter name="horaReporte" class="java.lang.String"/>
+	<parameter name="logo" class="java.awt.Image"/>
+	<field name="id" class="java.lang.Integer"/>
+	<field name="numeroOrden" class="java.lang.String"/>
+	<field name="tipoOrdenDescripcion" class="java.lang.String"/>
+	<field name="cuadrillaDescripcion" class="java.lang.String"/>
+	<field name="tipoCuadrillaDescripcion" class="java.lang.String"/>
+	<field name="zonaGeografica" class="java.lang.String"/>
+	<field name="estadoOrdenTrabajoDescripcion" class="java.lang.String"/>
+	<field name="circuitoCliente" class="java.lang.String"/>
+	<field name="tipoServicioDescripcion" class="java.lang.String"/>
+	<field name="servicio" class="java.lang.String"/>
+	<field name="supervisorDescripcion" class="java.lang.String"/>
+	<field name="datosComplementariosDireccion" class="java.lang.String"/>
+	<field name="motivoCancelacionTexto" class="java.lang.String"/>
+	<field name="numeroConexion" class="java.lang.String"/>
+	<field name="prioridad" class="java.lang.String"/>
+	<field name="fechaCreacion" class="java.time.LocalDateTime"/>
+	<field name="fechaFinalizacion" class="java.time.LocalDateTime"/>
+	<field name="fechaCreacionFormateada" class="java.lang.String"/>
+	<field name="fechaFinalizacionFormateada" class="java.lang.String"/>
+	<title height="80">
+		<element kind="textField" uuid="123e4567-e89b-12d3-a456-426614174000" x="0" y="65" width="1160" height="15" fontSize="9.0" italic="false" hTextAlign="Right" vTextAlign="Top">
+			<expression><![CDATA[
+		            "Generado por: " + $P{usuarioReporte} + 
+		            " | Fecha: " + $P{fechaReporte} + 
+		            " | Hora: " + $P{horaReporte}
+		        ]]></expression>
+		</element>
+		<element kind="image" uuid="59669672-ef94-4906-b4d4-abe93bcf7315" x="0" y="0" width="100" height="60">
+			<expression><![CDATA[$P{logo}]]></expression>
+		</element>
+		<element kind="textField" uuid="9d2e6423-68b2-4847-84f7-1f8831d63485" x="220" y="0" width="720" height="40" forecolor="#436FDE" fontName="Arial" fontSize="24.0" bold="true" hTextAlign="Center" vTextAlign="Middle">
+			<expression><![CDATA["Reporte Detallado de Órdenes de Trabajo"]]></expression>
+		</element>
+		<element kind="textField" uuid="bcb2713d-a708-4b6a-a53f-05e118b12723" x="110" y="40" width="970" height="21" hTextAlign="Center" vTextAlign="Middle">
+			<expression><![CDATA[ 
+	            "Filtros: " +
+	            ($P{fechaDesde} != null ? "Desde: " + $P{fechaDesde} + " | " : "") +
+	            ($P{fechaHasta} != null ? "Hasta: " + $P{fechaHasta} + " | " : "") +
+	            ($P{tipoTrabajo} != null && !$P{tipoTrabajo}.isEmpty() ? "Tipo de orden: " + $P{tipoTrabajo} + " | " : "") +
+	            ($P{cuadrilla} != null && !$P{cuadrilla}.isEmpty() ? "Cuadrilla: " + $P{cuadrilla} + " | " : "") +
+	            ($P{zonaGeografica} != null && !$P{zonaGeografica}.isEmpty() ? "Zona: " + $P{zonaGeografica} + " | " : "") +
+	            ($P{tipoCuadrilla} != null && !$P{tipoCuadrilla}.isEmpty() ? "Tipo Cuadrilla: " + $P{tipoCuadrilla} + " | " : "") +
+	            ($P{estado} != null && !$P{estado}.isEmpty() ? "Estado: " + $P{estado} + " | " : "") +
+	            ($P{eps} != null && !$P{eps}.isEmpty() ? "EPS: " + $P{eps} : "")]]></expression>
+		</element>
+	</title>
+	<columnHeader height="30">
+		<element kind="rectangle" uuid="2dfcfb63-0899-4c8d-aa86-65b70e43725c" mode="Opaque" x="0" y="0" width="1160" height="30" backcolor="#E0E0E0"/>
+		<element kind="staticText" uuid="50204f4b-6478-4936-aacf-a86d37100c19" x="0" y="0" width="60" height="30">
+			<text><![CDATA[ID]]></text>
+		</element>
+		<element kind="staticText" uuid="bbc2e235-23ef-4fe9-a948-a021d5c458ec" x="60" y="0" width="80" height="30">
+			<text><![CDATA[N° Orden]]></text>
+		</element>
+		<element kind="staticText" uuid="183aded3-b0a0-4bca-9c7b-d33cf49f4a41" x="140" y="0" width="80" height="30">
+			<text><![CDATA[Tipo Orden]]></text>
+		</element>
+		<element kind="staticText" uuid="9e442603-039e-4fe7-9fc6-ad36974922a2" x="220" y="0" width="80" height="30">
+			<text><![CDATA[Cuadrilla]]></text>
+		</element>
+		<element kind="staticText" uuid="99e8acbc-294b-485a-8433-5c760ad4a98d" x="300" y="0" width="80" height="30">
+			<text><![CDATA[Tipo Cuadrilla]]></text>
+		</element>
+		<element kind="staticText" uuid="75b73b1b-9b3e-4a82-974a-0b8f0220cd64" x="380" y="0" width="80" height="30">
+			<text><![CDATA[Zona]]></text>
+		</element>
+		<element kind="staticText" uuid="9a16a39b-5242-4d5c-9e3c-c226e2da563b" x="460" y="0" width="80" height="30">
+			<text><![CDATA[Estado]]></text>
+		</element>
+		<element kind="staticText" uuid="add38cf6-028a-490c-bdd2-72ed5a8f7040" x="540" y="0" width="80" height="30">
+			<text><![CDATA[Motivo de Cancelación]]></text>
+		</element>
+		<element kind="staticText" uuid="6b4e5009-927e-46ab-9e95-9895f978f76a" x="620" y="0" width="80" height="30">
+			<text><![CDATA[Tipo Servicio]]></text>
+		</element>
+		<element kind="staticText" uuid="0ff7f76c-8dc0-41f3-b668-290da0bfd9bf" x="700" y="0" width="100" height="30">
+			<text><![CDATA[Servicio]]></text>
+		</element>
+		<element kind="staticText" uuid="a048726d-1653-4cc7-8c17-666f09fa6d39" x="800" y="0" width="100" height="30">
+			<text><![CDATA[Encargado]]></text>
+		</element>
+		<element kind="staticText" uuid="e7b1f1d5-36e1-4870-9655-2709c561581a" x="900" y="0" width="100" height="30">
+			<text><![CDATA[Prioridad]]></text>
+		</element>
+		<element kind="staticText" uuid="1a0195e8-ef0f-46b5-8386-090a0da1603d" x="1000" y="0" width="80" height="30">
+			<text><![CDATA[F.Creación]]></text>
+		</element>
+		<element kind="staticText" uuid="665ba636-e38b-495e-93a9-23e4f08d2a68" x="1080" y="0" width="80" height="30">
+			<text><![CDATA[F.Finalización]]></text>
+		</element>
+	</columnHeader>
+	<detail>
+		<band height="20">
+			<element kind="textField" uuid="09c468a1-aeb4-40c2-92e6-bf59bb21693a" x="0" y="0" width="60" height="20">
+				<expression><![CDATA[$F{id} != null ? $F{id}.toString() : "-"]]></expression>
+				<box>
+					<pen lineWidth="0.5"/>
+				</box>
+			</element>
+			<element kind="textField" uuid="63625692-8a61-40e4-a815-29228558b652" x="60" y="0" width="80" height="20">
+				<expression><![CDATA[$F{numeroOrden} != null ? $F{numeroOrden} : "-"]]></expression>
+				<box>
+					<pen lineWidth="0.5"/>
+				</box>
+			</element>
+			<element kind="textField" uuid="1ed782d7-17c1-4103-bea4-673e5bc141cc" x="140" y="0" width="80" height="20">
+				<expression><![CDATA[$F{tipoOrdenDescripcion} != null ? $F{tipoOrdenDescripcion} : "-"]]></expression>
+				<box>
+					<pen lineWidth="0.5"/>
+				</box>
+			</element>
+			<element kind="textField" uuid="86208156-0e40-48da-b559-c8317cd289ba" x="220" y="0" width="80" height="20">
+				<expression><![CDATA[$F{cuadrillaDescripcion} != null ? $F{cuadrillaDescripcion} : "-"]]></expression>
+				<box>
+					<pen lineWidth="0.5"/>
+				</box>
+			</element>
+			<element kind="textField" uuid="fb091209-3658-4b2c-85b0-726aa7d13692" x="300" y="0" width="80" height="20">
+				<expression><![CDATA[$F{tipoCuadrillaDescripcion} != null ? $F{tipoCuadrillaDescripcion} : "-"]]></expression>
+				<box>
+					<pen lineWidth="0.5"/>
+				</box>
+			</element>
+			<element kind="textField" uuid="86e3f3d0-300e-4f6f-ba49-a0c11ad41dda" x="380" y="0" width="80" height="20">
+				<expression><![CDATA[$F{zonaGeografica} != null ? $F{zonaGeografica} : "-"]]></expression>
+				<box>
+					<pen lineWidth="0.5"/>
+				</box>
+			</element>
+			<element kind="textField" uuid="c6c8b8cb-af4f-45e1-bea5-6b75aa5b80f1" x="460" y="0" width="80" height="20">
+				<expression><![CDATA[$F{estadoOrdenTrabajoDescripcion} != null ? $F{estadoOrdenTrabajoDescripcion} : "-"]]></expression>
+				<box>
+					<pen lineWidth="0.5"/>
+				</box>
+			</element>
+			<element kind="textField" uuid="2ab395af-78ad-4fd2-b4fd-8311ed39b72a" x="540" y="0" width="80" height="20">
+				<expression><![CDATA[$F{motivoCancelacionTexto} != null ? $F{motivoCancelacionTexto} : "-"]]></expression>
+				<box>
+					<pen lineWidth="0.5"/>
+				</box>
+			</element>
+			<element kind="textField" uuid="280d7dbc-9740-4aba-aefc-bd9e2edae94e" x="620" y="0" width="80" height="20">
+				<expression><![CDATA[$F{tipoServicioDescripcion} != null ? $F{tipoServicioDescripcion} : "-"]]></expression>
+				<box>
+					<pen lineWidth="0.5"/>
+				</box>
+			</element>
+			<element kind="textField" uuid="b7fe2156-f5cf-458b-90ac-d357533318a5" x="700" y="0" width="100" height="20">
+				<expression><![CDATA[$F{servicio} != null ? $F{servicio} : "-"]]></expression>
+				<box>
+					<pen lineWidth="0.5"/>
+				</box>
+			</element>
+			<element kind="textField" uuid="4d1b5ba0-0a40-47da-87d5-8566167eea70" x="800" y="0" width="100" height="20">
+				<expression><![CDATA[$F{supervisorDescripcion} != null ? $F{supervisorDescripcion} : "-"]]></expression>
+				<box>
+					<pen lineWidth="0.5"/>
+				</box>
+			</element>
+			<element kind="textField" uuid="adde43ec-3e2b-4fab-960d-57043b59c062" x="900" y="0" width="100" height="20">
+				<expression><![CDATA[$F{prioridad} != null ? $F{prioridad} : "-"]]></expression>
+				<box>
+					<pen lineWidth="0.5"/>
+				</box>
+			</element>
+			<element kind="textField" uuid="0dc85caa-ab87-4de9-ac26-fc4795a7fdb8" x="1000" y="0" width="80" height="20">
+				<expression><![CDATA[$F{fechaCreacionFormateada}]]></expression>
+				<box>
+					<pen lineWidth="0.5"/>
+				</box>
+			</element>
+			<element kind="textField" uuid="6ffd0802-cac0-4fa7-9851-ca46e9af22a3" x="1080" y="0" width="80" height="20">
+				<expression><![CDATA[$F{fechaFinalizacionFormateada}]]></expression>
+				<box>
+					<pen lineWidth="0.5"/>
+				</box>
+			</element>
+		</band>
+	</detail>
+</jasperReport>
